@@ -1,0 +1,44 @@
+body.dark {
+    /* Cores principais da paleta Tokyo Night */
+    --primary: #7aa2f7;                 /* Azul */
+    --on-primary: #1a1b26;
+    --primary-container: #293552;
+    --on-primary-container: #c0caf5;
+
+    --secondary: #bb9af7;               /* Roxo / Magenta */
+    --on-secondary: #1a1b26;
+    --secondary-container: #382e52;
+    --on-secondary-container: #e2d9ff;
+
+    --tertiary: #9ece6a;                /* Verde */
+    --on-tertiary: #16161e;
+    --tertiary-container: #283824;
+    --on-tertiary-container: #d8f3c0;
+
+    /* Fundos e superfícies */
+    --background: #1a1b26;
+    --on-background: #c0caf5;
+    --surface: #1a1b26;
+    --on-surface: #c0caf5;
+    --surface-container-low: #16161e;
+    --surface-container: #1f2335;
+    --surface-container-high: #24283b;
+    --surface-container-highest: #292e42;
+
+    /* Bordas e estados */
+    --outline: #565f89;
+    --outline-variant: #414868;
+    --error: #f7768e;
+    --on-error: #1a1b26;
+    --error-container: #472330;
+    --on-error-container: #ffd9e2;
+
+    /* Tons extras da paleta Tokyo Night para detalhes/cards */
+    --tn-cyan: #7dcfff;
+    --tn-yellow: #e0af68;
+    --tn-orange: #ff9e64;
+    --tn-green: #9ece6a;
+    --tn-magenta: #bb9af7;
+    --tn-blue: #7aa2f7;
+    --tn-red: #f7768e;
+}
