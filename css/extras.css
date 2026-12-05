@@ -1,0 +1,67 @@
+.container-compacto {
+    max-width: 960px;
+    margin: 0 auto;
+    width: 100%;
+    min-width: 0;
+}
+.container-maior {
+    max-width: 1260px;
+    margin: 0 auto;
+    width: 100%;
+    min-width: 0;
+}
+.stream {
+    background-image: url("../images/streamlit.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 2rem;
+}
+.canvas-article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.canvas-article canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+@media (max-width: 600px) {
+    .hero-row {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 1rem;
+    }
+    .hero-row .max {
+        flex: none;
+        width: 100%;
+    }
+    .hero-chips {
+        justify-content: center;
+    }
+    .stream {
+        padding: 1rem;
+    }
+    .footer-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    .footer-row .max {
+        flex: none;
+        width: 100%;
+    }
+    .footer-row nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
